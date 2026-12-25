@@ -36,6 +36,31 @@ document.getElementById('heroForm').addEventListener('submit',event=>{
   const hero={name,avatar:chosenAvatar,interests,level:1,createdAt:new Date().toISOString()};
   localStorage.setItem('abtal-hero-profile',JSON.stringify(hero));
   document.getElementById('savedHero').hidden=false;document.getElementById('savedHeroText').textContent=translations[lang].makerSaved;
-  feedback.textContent='';heroNamePreview.textContent=name;avatarPreview.textContent=chosenAvatar;
-});
-try{const savedHero=JSON.parse(localStorage.getItem('abtal-hero-profile')||'null');if(savedHero){heroNameInput.value=savedHero.name;heroNamePreview.textContent=savedHero.name;chosenAvatar=savedHero.avatar||chosenAvatar;avatarPreview.textContent=chosenAvatar;document.querySelectorAll('.avatar-choice').forEach(button=>{const active=button.dataset.avatar===chosenAvatar;button.classList.toggle('selected',active);button.setAttribute('aria-pressed',String(active))});(savedHero.interests||[]).forEach(value=>{const input=document.querySelector('.interest-options input[value="'+value+'"]');if(input)input.checked=true});document.getElementById('savedHero').hidden=false;document.getElementById('savedHeroText').textContent=translations[langSelect.value].makerSaved}}catch(error){console.warn('Could not restore hero profile',error)}
+   feedback.textContent='';heroNamePreview.textContent=name;avatarPreview.textContent=chosenAvatar;
+   showHeroDashboard(hero);
+ });
+ function showHeroDashboard(hero){
+   const dashboard=document.getElementById('heroDashboard');
+   if(!dashboard)return;
+   dashboard.hidden=false;
+   document.getElementById('dashboardName').textContent=hero.name;
+   document.getElementById('dashboardAvatar').textContent=hero.avatar||'🧑‍🚀';
+   document.getElementById('dashboardLevel').textContent=hero.level||1;
+   document.getElementById('dashboardXP').textContent=hero.xp||0;
+   document.getElementById('dashboardTasks').textContent=hero.completedChallenges||0;
+   const done=!!hero.firstChallengeDone;
+   const challengeButton=document.getElementById('completeChallenge');
+   challengeButton.disabled=done;
+   challengeButton.textContent=done?'أُنجز التحدي ✓':'أنجزت التحدي +10 نقاط';
+   document.getElementById('challengeFeedback').textContent=done?'أحسنت! لقد حصلت على نقاطك.':'';
+   dashboard.scrollIntoView({behavior:'smooth',block:'start'});
+ }
+ document.getElementById('completeChallenge').addEventListener('click',()=>{
+   try{
+     const hero=JSON.parse(localStorage.getItem('abtal-hero-profile')||'null');
+     if(!hero)return;
+     if(!hero.firstChallengeDone){hero.firstChallengeDone=true;hero.xp=(hero.xp||0)+10;hero.completedChallenges=(hero.completedChallenges||0)+1;localStorage.setItem('abtal-hero-profile',JSON.stringify(hero));}
+     showHeroDashboard(hero);
+   }catch(error){document.getElementById('challengeFeedback').textContent='تعذر حفظ التقدم على هذا الجهاز. حاول مرة أخرى.';}
+ });
+try{const savedHero=JSON.parse(localStorage.getItem('abtal-hero-profile')||'null');if(savedHero){heroNameInput.value=savedHero.name;heroNamePreview.textContent=savedHero.name;chosenAvatar=savedHero.avatar||chosenAvatar;avatarPreview.textContent=chosenAvatar;document.querySelectorAll('.avatar-choice').forEach(button=>{const active=button.dataset.avatar===chosenAvatar;button.classList.toggle('selected',active);button.setAttribute('aria-pressed',String(active))});(savedHero.interests||[]).forEach(value=>{const input=document.querySelector('.interest-options input[value="'+value+'"]');if(input)input.checked=true});document.getElementById('savedHero').hidden=false;document.getElementById('savedHeroText').textContent=translations[langSelect.value].makerSaved;showHeroDashboard(savedHero)}}catch(error){console.warn('Could not restore hero profile',error)}

@@ -21,3 +21,10 @@
 
 ## حدود النسخة التجريبية
 هذه واجهة أولية تعمل دون خادم أو قاعدة بيانات. ملف البطل محفوظ على الجهاز والمتصفح الحالي فقط؛ لا توجد حسابات مستخدمين أو مزامنة بين الأجهزة أو لوحة ولي الأمر أو ذكاء اصطناعي متصل بعد. لا تدخل بيانات شخصية حساسة للأطفال في هذه النسخة.
+
+
+## v0.4 — Hero journey fix
+- The hero form now saves the profile and scrolls to a personalized journey dashboard.
+- The first kindness/value challenge awards 10 XP and saves completion locally on the same device/browser.
+- Existing profiles are restored and the dashboard is shown on page load.
+- This prototype uses browser localStorage; it does not sync across devices or accounts.
