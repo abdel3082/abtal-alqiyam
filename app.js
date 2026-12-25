@@ -13,7 +13,22 @@ function setLanguage(lang){const dict=translations[lang]||translations.ar;docume
 langSelect.addEventListener('change',e=>setLanguage(e.target.value));
 const saved=localStorage.getItem('abtal-language')||'ar';langSelect.value=saved;setLanguage(saved);
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('completeMission').addEventListener('click',()=>{const lang=langSelect.value;document.getElementById('missionFeedback').textContent=translations[lang].missionDone;document.getElementById('completeMission').classList.add('completed');document.getElementById('completeMission').setAttribute('aria-pressed','true');localStorage.setItem('abtal-mission-'+new Date().toDateString(),'done')});
+function completeSmileChallenge(){
+  const lang=langSelect.value;
+  document.getElementById('missionFeedback').textContent=translations[lang].missionDone;
+  document.getElementById('completeMission').classList.add('completed');
+  document.getElementById('completeMission').setAttribute('aria-pressed','true');
+  localStorage.setItem('abtal-mission-'+new Date().toDateString(),'done');
+  try{
+    const hero=JSON.parse(localStorage.getItem('abtal-hero-profile')||'null');
+    if(hero){
+      if(!hero.firstChallengeDone){hero.firstChallengeDone=true;hero.xp=(hero.xp||0)+10;hero.completedChallenges=(hero.completedChallenges||0)+1;hero.badges=Array.from(new Set([...(hero.badges||[]),'smile-maker']));}
+      localStorage.setItem('abtal-hero-profile',JSON.stringify(hero));showHeroDashboard(hero);
+      document.getElementById('challengeFeedback').textContent='أحسنت! حصلت على 10 نقاط وشارة صانع الابتسامة ☀️';
+    }
+  }catch(error){console.warn('Could not save challenge reward',error)}
+}
+document.getElementById('completeMission').addEventListener('click',completeSmileChallenge);
 document.getElementById('menuToggle').addEventListener('click',()=>document.querySelector('.nav-links').classList.toggle('open'));
 document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.nav-links').classList.remove('open')));
 
@@ -45,8 +60,12 @@ document.getElementById('heroForm').addEventListener('submit',event=>{
    dashboard.hidden=false;
    document.getElementById('dashboardName').textContent=hero.name;
    document.getElementById('dashboardAvatar').textContent=hero.avatar||'🧑‍🚀';
-   document.getElementById('dashboardLevel').textContent=hero.level||1;
-   document.getElementById('dashboardXP').textContent=hero.xp||0;
+   const xp=hero.xp||0;const level=Math.floor(xp/50)+1;hero.level=level;
+   document.getElementById('dashboardLevel').textContent=level;
+   document.getElementById('dashboardXP').textContent=xp;
+   const badgeUnlocked=(hero.badges||[]).includes('smile-maker')||!!hero.firstChallengeDone;
+   const badge=document.getElementById('smileBadge');if(badge){badge.classList.toggle('badge-unlocked',badgeUnlocked);badge.classList.toggle('badge-locked',!badgeUnlocked);document.getElementById('smileBadgeStatus').textContent=badgeUnlocked?'مكتسبة':'مقفلة';badge.querySelector('small').textContent=badgeUnlocked?'أنجزت أول تحدٍ ونشرت ابتسامة.':'تُفتح بعد إنجاز تحدي «اصنع ابتسامة»';}
+   document.getElementById('levelNote').textContent='تبقّى '+(50-(xp%50))+' نقطة للمستوى التالي.';
    document.getElementById('dashboardTasks').textContent=hero.completedChallenges||0;
    const done=!!hero.firstChallengeDone;
    const challengeButton=document.getElementById('completeChallenge');
@@ -59,7 +78,7 @@ document.getElementById('heroForm').addEventListener('submit',event=>{
    try{
      const hero=JSON.parse(localStorage.getItem('abtal-hero-profile')||'null');
      if(!hero)return;
-     if(!hero.firstChallengeDone){hero.firstChallengeDone=true;hero.xp=(hero.xp||0)+10;hero.completedChallenges=(hero.completedChallenges||0)+1;localStorage.setItem('abtal-hero-profile',JSON.stringify(hero));}
+     if(!hero.firstChallengeDone){hero.firstChallengeDone=true;hero.xp=(hero.xp||0)+10;hero.completedChallenges=(hero.completedChallenges||0)+1;hero.badges=Array.from(new Set([...(hero.badges||[]),'smile-maker']));localStorage.setItem('abtal-hero-profile',JSON.stringify(hero));}
      showHeroDashboard(hero);
    }catch(error){document.getElementById('challengeFeedback').textContent='تعذر حفظ التقدم على هذا الجهاز. حاول مرة أخرى.';}
  });

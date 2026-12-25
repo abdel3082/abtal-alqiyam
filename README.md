@@ -28,3 +28,11 @@
 - The first kindness/value challenge awards 10 XP and saves completion locally on the same device/browser.
 - Existing profiles are restored and the dashboard is shown on page load.
 - This prototype uses browser localStorage; it does not sync across devices or accounts.
+
+
+## v0.5 — Badges and levels
+- Completing “اصنع ابتسامة / Create a smile / Offrir un sourire” awards 10 XP once per hero.
+- Unlocks the “صانع الابتسامة / Smile Maker” badge.
+- Hero dashboard calculates levels at 50 XP per level and shows badge status.
+- Progress remains stored in the same browser/device using localStorage.
+- Replace the existing `index.html`, `styles.css`, `app.js`, and `README.md` in the GitHub Pages repository root.
