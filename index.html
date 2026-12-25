@@ -19,6 +19,7 @@
       <span class="brand-copy"><strong data-i18n="brand">أبطال القيم</strong><small data-i18n="brandSub">جيل العظماء</small></span>
     </a>
     <nav class="nav-links">
+      <a href="#create-hero" data-i18n="navHero">بطلي</a>
       <a href="#journey" data-i18n="navJourney">رحلتنا</a>
       <a href="#values" data-i18n="navValues">القيم</a>
       <a href="#stories" data-i18n="navStories">القصص</a>
@@ -69,6 +70,27 @@
 
     <section class="intro-strip">
       <div class="section-shell strip-inner"><span class="strip-symbol">✧</span><p data-i18n="manifesto">العظمة ليست لقبًا نمنحه… بل أثرٌ نبنيه بالعلم والخلق والعمل.</p><span class="strip-symbol">✧</span></div>
+    </section>
+
+    <section class="section-shell section-block hero-maker" id="create-hero">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="makerEyebrow">شخصيتك تبدأ هنا</span></div><h2 data-i18n="makerTitle">أنشئ <em>بطلك.</em></h2></div>
+        <p data-i18n="makerLead">اختر اسمًا ورمزًا يعبران عنك، وحدد ما تحب تعلمه. هذه بداية رحلتك الخاصة.</p>
+      </div>
+      <div class="maker-panel">
+        <div class="maker-preview"><div class="maker-halo"></div><div class="maker-avatar" id="avatarPreview" aria-live="polite">🧑‍🚀</div><span class="maker-level" data-i18n="makerLevel">المستوى ١ • مستكشف جديد</span><h3 id="heroNamePreview" data-i18n="makerDefaultName">بطلي الصغير</h3><p data-i18n="makerPreviewText">كل إنجاز يبدأ بخطوة طيبة.</p></div>
+        <form class="maker-form" id="heroForm">
+          <label for="heroName" data-i18n="makerNameLabel">ما اسم بطلك؟</label><input id="heroName" maxlength="24" placeholder="مثال: فارس الحكمة" data-i18n-placeholder="makerNamePlaceholder" autocomplete="off">
+          <span class="maker-label" data-i18n="makerAvatarLabel">اختر رمز بطلك</span>
+          <div class="avatar-options" role="group" aria-label="Choose an avatar">
+            <button type="button" class="avatar-choice selected" data-avatar="🧑‍🚀" aria-pressed="true">🧑‍🚀</button><button type="button" class="avatar-choice" data-avatar="🧕" aria-pressed="false">🧕</button><button type="button" class="avatar-choice" data-avatar="🧑‍🔬" aria-pressed="false">🧑‍🔬</button><button type="button" class="avatar-choice" data-avatar="🦸" aria-pressed="false">🦸</button><button type="button" class="avatar-choice" data-avatar="🧙" aria-pressed="false">🧙</button>
+          </div>
+          <span class="maker-label" data-i18n="makerInterestsLabel">ما المجالات التي تحبها؟</span>
+          <div class="interest-options"><label><input type="checkbox" value="science"><span data-i18n="interestScience">العلم</span></label><label><input type="checkbox" value="quran"><span data-i18n="interestQuran">القرآن</span></label><label><input type="checkbox" value="history"><span data-i18n="interestHistory">التاريخ</span></label><label><input type="checkbox" value="invention"><span data-i18n="interestInvention">الاختراعات</span></label><label><input type="checkbox" value="leadership"><span data-i18n="interestLeadership">القيادة</span></label><label><input type="checkbox" value="creativity"><span data-i18n="interestCreativity">الإبداع</span></label></div>
+          <button class="button button-gold maker-submit" type="submit"><span data-i18n="makerSave">احفظ بطلي وابدأ الرحلة</span><b>↗</b></button><p class="maker-feedback" id="heroFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="maker-saved" id="savedHero" hidden><span>✦</span><p id="savedHeroText"></p></div>
     </section>
 
     <section class="section-shell section-block" id="journey">
