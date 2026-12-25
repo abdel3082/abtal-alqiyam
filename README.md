@@ -43,3 +43,6 @@
 - الإجابة الصحيحة تمنح 15 نقطة خبرة مرة واحدة لكل بطل، وتفتح شارة «حارس الصدق».
 - تُحفظ النتيجة على الجهاز نفسه باستخدام التخزين المحلي.
 - للحفاظ على تقدم المستخدمين الحاليين، لا تحذفوا بيانات المتصفح أو التخزين المحلي عند تحديث الملفات.
+
+
+Version 0.7 adds the third interactive challenge, Teamwork (20 XP), and the Team Spirit badge. Existing hero progress is preserved in localStorage.
