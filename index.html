@@ -3,81 +3,131 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#075b46">
-  <meta name="description" content="أبطال القيم – نزرع القيم اليوم، لنصنع عظماء الغد.">
+  <meta name="theme-color" content="#092b25">
+  <meta name="description" content="أبطال القيم – جيل العظماء: رحلة تربوية تجمع القيم والقصص والمعرفة والإبداع.">
   <title>أبطال القيم – جيل العظماء</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="topbar">
-    <a class="brand" href="#" aria-label="أبطال القيم">
-      <span class="brand-mark">✦</span>
-      <span><strong data-i18n="brand">أبطال القيم</strong><small data-i18n="tagline">جيل العظماء</small></span>
+    <a class="brand" href="#home" aria-label="أبطال القيم">
+      <span class="brand-mark"><span>أ</span><i></i></span>
+      <span class="brand-copy"><strong data-i18n="brand">أبطال القيم</strong><small data-i18n="brandSub">جيل العظماء</small></span>
     </a>
-    <div class="header-actions">
-      <label class="sr-only" for="language" data-i18n="language">اللغة</label>
-      <select id="language" aria-label="Language">
-        <option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option>
-      </select>
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav class="nav-links">
+      <a href="#journey" data-i18n="navJourney">رحلتنا</a>
+      <a href="#values" data-i18n="navValues">القيم</a>
+      <a href="#stories" data-i18n="navStories">القصص</a>
+      <a href="#family" data-i18n="navFamily">للأسرة</a>
+    </nav>
+    <div class="top-actions">
+      <label class="language-wrap"><span class="sr-only">Language</span>
+        <select id="language" aria-label="Language">
+          <option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option>
+        </select>
+      </label>
+      <a class="nav-cta" href="#journey" data-i18n="start">ابدأ الرحلة <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero section-shell" id="home">
       <div class="hero-copy">
-        <span class="eyebrow" data-i18n="eyebrow">رحلة تنمو فيها القيم</span>
-        <h1 data-i18n="heroTitle">نزرع القيم اليوم،<br>لنصنع عظماء الغد.</h1>
-        <p data-i18n="heroText">رحلة عائلية تجمع الإيمان والأخلاق والمعرفة والإبداع، من خلال قصص وأنشطة وتحديات هادفة.</p>
-        <a class="primary-btn" href="#journey" data-i18n="start">ابدأ الرحلة</a>
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="eyebrow">رحلة تصنع الفرق… من الداخل إلى العالم</span></div>
+        <h1 data-i18n="heroTitle">نزرع القيم اليوم،<br><em>لنصنع عظماء الغد.</em></h1>
+        <p class="hero-lead" data-i18n="heroLead">مساحة تنمو فيها العقول والقلوب معًا؛ يتعلّم فيها أبناؤنا بالقصص، ويكتشفون قوتهم بالتحديات، ويصنعون أثرًا طيبًا كل يوم.</p>
+        <div class="hero-buttons">
+          <a class="button button-gold" href="#journey"><span data-i18n="discover">اكتشف الرحلة</span><b>↗</b></a>
+          <a class="text-link" href="#values"><span class="play-icon">▷</span><span data-i18n="exploreValues">تعرّف على القيم</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><span>✦</span><span>ع</span><span>ق</span></div>
+          <p><strong data-i18n="forEveryFamily">لكل أسرة تؤمن بالمستقبل</strong><small data-i18n="smallSteps">خطوات صغيرة تصنع أثرًا كبيرًا</small></p>
+        </div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="sun"></div><div class="arch arch-one"></div><div class="arch arch-two"></div>
-        <div class="book">✧</div><div class="star s1">✦</div><div class="star s2">✧</div>
+      <div class="hero-art" aria-label="Illustration of a child discovering a world of knowledge">
+        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+        <div class="art-sun"></div>
+        <div class="art-star star-a">✦</div><div class="art-star star-b">✧</div><div class="art-star star-c">✦</div>
+        <div class="art-label label-top"><span>✧</span><span data-i18n="artLabelTop">فضول يقود إلى المعرفة</span></div>
+        <div class="book-stack">
+          <div class="book book-back"></div><div class="book book-mid"></div>
+          <div class="book book-front"><span class="book-symbol">✧</span><b data-i18n="bookTitle">عالم<br>القيم</b><small>VALUES • KNOWLEDGE</small></div>
+        </div>
+        <div class="plant plant-left"><i></i><i></i><i></i><b></b></div>
+        <div class="plant plant-right"><i></i><i></i><i></i><b></b></div>
+        <div class="art-label label-bottom"><span class="label-icon">★</span><span><b data-i18n="artLabelBottom">كل يوم فرصة للنمو</b><small data-i18n="artLabelSmall">تعلّم • جرّب • أبدع</small></span></div>
+        <div class="hero-ring"></div>
       </div>
+      <div class="hero-bottom-note"><span>01</span><span class="note-line"></span><span data-i18n="heroFoot">رحلة بناء الإنسان</span></div>
     </section>
 
-    <section class="section intro" id="journey">
+    <section class="intro-strip">
+      <div class="section-shell strip-inner"><span class="strip-symbol">✧</span><p data-i18n="manifesto">العظمة ليست لقبًا نمنحه… بل أثرٌ نبنيه بالعلم والخلق والعمل.</p><span class="strip-symbol">✧</span></div>
+    </section>
+
+    <section class="section-shell section-block" id="journey">
       <div class="section-heading">
-        <span class="eyebrow" data-i18n="discover">اكتشف وتعلّم</span>
-        <h2 data-i18n="pathTitle">كل قيمة بداية حكاية</h2>
-        <p data-i18n="pathText">اختر قيمة، اقرأ قصتها، ثم جرّب تحدياً صغيراً مع أسرتك.</p>
+        <div><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="journeyEyebrow">كيف ننمو؟</span></div><h2 data-i18n="journeyTitle">رحلة صغيرة، <em>وأثر كبير.</em></h2></div>
+        <p data-i18n="journeyLead">نحوّل المعاني الجميلة إلى تجارب يومية بسيطة، تجمع بين المتعة والتعلّم والعمل.</p>
       </div>
-      <div class="value-grid" id="valueGrid"></div>
+      <div class="journey-grid">
+        <article class="journey-card journey-card-dark"><div class="card-number">01 / DISCOVER</div><div class="journey-icon">◈</div><h3 data-i18n="stepOne">اكتشف</h3><p data-i18n="stepOneText">تعرّف إلى قيمة جديدة من خلال قصة قريبة من عالمك.</p><span class="card-arrow">↗</span></article>
+        <article class="journey-card journey-card-gold"><div class="card-number">02 / PRACTICE</div><div class="journey-icon">✳</div><h3 data-i18n="stepTwo">مارس</h3><p data-i18n="stepTwoText">حوّل ما تعلّمته إلى تحدٍّ صغير في البيت أو المدرسة.</p><span class="card-arrow">↗</span></article>
+        <article class="journey-card journey-card-light"><div class="card-number">03 / GROW</div><div class="journey-icon">⌁</div><h3 data-i18n="stepThree">انمُ</h3><p data-i18n="stepThreeText">احتفل بتقدّمك، وشارك أثرًا طيبًا مع من حولك.</p><span class="card-arrow">↗</span></article>
+      </div>
     </section>
 
-    <section class="challenge">
-      <div>
-        <span class="eyebrow" data-i18n="today">تحدّي اليوم</span>
-        <h2 data-i18n="challengeTitle">عمل صغير… أثر كبير</h2>
-        <p data-i18n="challengeText">اختر عملاً نافعاً اليوم: ساعد في المنزل، أو قل كلمة طيبة، أو شارك معلومة جديدة.</p>
+    <section class="values-section" id="values">
+      <div class="section-shell section-block">
+        <div class="section-heading">
+          <div><div class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span><span data-i18n="valuesEyebrow">أساس الشخصية</span></div><h2 data-i18n="valuesTitle">قيم تُضيء <em>الطريق.</em></h2></div>
+          <p data-i18n="valuesLead">ست ركائز نغرسها بالممارسة والقدوة، لتصبح جزءًا من شخصية الطفل واختياراته.</p>
+        </div>
+        <div class="values-grid">
+          <article class="value-card"><span class="value-icon">◇</span><span class="value-index">01</span><h3 data-i18n="honesty">الصدق</h3><p data-i18n="honestyText">أن تكون كلمتنا مرآة لقلوبنا.</p></article>
+          <article class="value-card"><span class="value-icon">♢</span><span class="value-index">02</span><h3 data-i18n="trust">الأمانة</h3><p data-i18n="trustText">أن نحفظ الحقوق ونفي بالعهود.</p></article>
+          <article class="value-card"><span class="value-icon">✦</span><span class="value-index">03</span><h3 data-i18n="courage">الشجاعة</h3><p data-i18n="courageText">أن نختار الصواب بثبات ورحمة.</p></article>
+          <article class="value-card"><span class="value-icon">♡</span><span class="value-index">04</span><h3 data-i18n="mercy">الرحمة</h3><p data-i18n="mercyText">أن نشعر بالآخرين ونحسن إليهم.</p></article>
+          <article class="value-card"><span class="value-icon">⌘</span><span class="value-index">05</span><h3 data-i18n="knowledge">حب العلم</h3><p data-i18n="knowledgeText">أن نسأل ونتعلّم ونبحث عن الحقيقة.</p></article>
+          <article class="value-card"><span class="value-icon">✺</span><span class="value-index">06</span><h3 data-i18n="creativity">الإبداع</h3><p data-i18n="creativityText">أن نحول الأفكار إلى حلول نافعة.</p></article>
+        </div>
       </div>
-      <button class="gold-btn" id="completeChallenge" data-i18n="complete">أنجزت التحدي</button>
-      <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
     </section>
 
-    <section class="section family">
-      <div class="family-icon">♡</div>
-      <div><span class="eyebrow" data-i18n="familyEyebrow">نتعلّم معاً</span>
-        <h2 data-i18n="familyTitle">الأسرة شريك الرحلة</h2>
-        <p data-i18n="familyText">تتحول القيم إلى سلوك حين يشارك الوالدان والأبناء في الحوار والقصص والتجارب اليومية.</p>
+    <section class="section-shell section-block story-section" id="stories">
+      <div class="story-visual">
+        <div class="story-glow"></div><div class="story-spark">✧</div>
+        <div class="story-illustration"><div class="moon"></div><div class="arch arch-one"></div><div class="arch arch-two"></div><div class="story-book"><span>حكاية</span><b>الأثر<br>الطيب</b><small>A GOOD DEED</small></div><div class="story-ground"></div></div>
+        <div class="story-caption"><span>✦</span><span data-i18n="storyCaption">حكايات توقظ الخيال وتُهذّب القلب</span></div>
       </div>
+      <div class="story-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="storyEyebrow">من مكتبة الحكايات</span></div>
+        <h2 data-i18n="storyTitle">كل قيمة…<br><em>وراءها حكاية.</em></h2>
+        <p data-i18n="storyLead">القصة بابٌ إلى القلب والعقل. نبدأ بحكايات قصيرة تفتح باب الحوار، وتمنح الطفل فرصة ليرى القيمة في مواقف الحياة.</p>
+        <div class="story-meta"><span>✧</span><span data-i18n="storyMeta">قصة قصيرة • سؤال للتفكير • نشاط عائلي</span></div>
+        <a class="button button-outline" href="#challenge"><span data-i18n="readStory">اكتشف قصة اليوم</span><b>↗</b></a>
+      </div>
+    </section>
+
+    <section class="challenge-section" id="challenge">
+      <div class="section-shell challenge-layout">
+        <div class="challenge-copy"><div class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span><span data-i18n="challengeEyebrow">تحدّي اليوم</span></div><h2 data-i18n="challengeTitle">الأثر يبدأ<br><em>بخطوة منك.</em></h2><p data-i18n="challengeLead">اختر عملًا صغيرًا، ونفّذه اليوم. فالقيم تكبر حين نعيشها.</p><div class="challenge-tag">✦ <span data-i18n="challengeTag">تحدٍّ عائلي بسيط</span></div></div>
+        <div class="challenge-card"><div class="challenge-card-top"><span data-i18n="todayMission">مهمتك اليوم</span><span class="mission-count">01 <i>/ 01</i></span></div><div class="mission-icon">♡</div><h3 data-i18n="missionTitle">اصنع ابتسامة</h3><p data-i18n="missionText">قدّم مساعدة أو كلمة طيبة لشخص من حولك، دون أن تنتظر مقابلًا.</p><div class="mission-question" data-i18n="missionQuestion">كيف ستصنع أثرًا طيبًا اليوم؟</div><button class="button button-gold mission-button" id="completeMission"><span data-i18n="completeMission">أنجزت التحدي</span><b>✓</b></button><p class="mission-feedback" id="missionFeedback" aria-live="polite"></p></div>
+      </div>
+    </section>
+
+    <section class="section-shell family-section section-block" id="family">
+      <div class="family-mark">⌂</div><div class="family-copy"><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="familyEyebrow">شراكة تصنع الأثر</span></div><h2 data-i18n="familyTitle">الأسرة هي <em>البداية.</em></h2><p data-i18n="familyLead">نؤمن أن بناء جيل عظيم يبدأ من بيتٍ يحتضن الحوار، ويقدّر المحاولة، ويكون فيه الكبار قدوة بالفعل قبل القول.</p></div><div class="family-quote"><span>“</span><p data-i18n="familyQuote">ازرع قيمة، وامنحها وقتًا… وسترى أثرها ينمو.</p><small data-i18n="familyQuoteSmall">رسالتنا لكل أسرة</small></div>
     </section>
   </main>
 
-  <footer>
-    <div class="brand footer-brand"><span class="brand-mark">✦</span><span><strong data-i18n="brand">أبطال القيم</strong><small data-i18n="tagline">جيل العظماء</small></span></div>
-    <p data-i18n="footer">من جذور الحضارة إلى آفاق المستقبل.</p>
-    <small>© <span id="year"></span> <span data-i18n="rights">أبطال القيم. جميع الحقوق محفوظة.</span></small>
-  </footer>
-
-  <dialog id="storyDialog">
-    <button class="close-dialog" id="closeDialog" aria-label="Close">×</button>
-    <span class="eyebrow" id="storyLabel"></span>
-    <h2 id="storyTitle"></h2>
-    <p id="storyBody"></p>
-    <div class="mini-task"><strong data-i18n="familyQuestion">سؤال للأسرة</strong><p id="storyQuestion"></p></div>
-  </dialog>
+  <footer class="footer"><div class="section-shell footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark"><span>أ</span><i></i></span><span class="brand-copy"><strong data-i18n="brand">أبطال القيم</strong><small data-i18n="brandSub">جيل العظماء</small></span></a><p data-i18n="footerLine">نزرع القيم اليوم، لنصنع عظماء الغد.</p><span class="footer-copy">© <span id="year"></span> <span data-i18n="rights">جميع الحقوق محفوظة</span></span></div></footer>
   <script src="app.js"></script>
 </body>
 </html>

@@ -1,97 +1,18 @@
 const translations = {
-ar: {
- brand:"أبطال القيم",tagline:"جيل العظماء",language:"اللغة",eyebrow:"رحلة تنمو فيها القيم",
- heroTitle:"نزرع القيم اليوم،<br>لنصنع عظماء الغد.",heroText:"رحلة عائلية تجمع الإيمان والأخلاق والمعرفة والإبداع، من خلال قصص وأنشطة وتحديات هادفة.",
- start:"ابدأ الرحلة",discover:"اكتشف وتعلّم",pathTitle:"كل قيمة بداية حكاية",pathText:"اختر قيمة، اقرأ قصتها، ثم جرّب تحدياً صغيراً مع أسرتك.",
- today:"تحدّي اليوم",challengeTitle:"عمل صغير… أثر كبير",challengeText:"اختر عملاً نافعاً اليوم: ساعد في المنزل، أو قل كلمة طيبة، أو شارك معلومة جديدة.",
- complete:"أنجزت التحدي",familyEyebrow:"نتعلّم معاً",familyTitle:"الأسرة شريك الرحلة",familyText:"تتحول القيم إلى سلوك حين يشارك الوالدان والأبناء في الحوار والقصص والتجارب اليومية.",
- footer:"من جذور الحضارة إلى آفاق المستقبل.",rights:"أبطال القيم. جميع الحقوق محفوظة.",familyQuestion:"سؤال للأسرة",
- values:[
-  ["🤍","الصدق","نقول الحقيقة ونطمئن إلى قوة الأمانة.","كان سامي يلعب قرب الحديقة، فكسر مزهرية دون قصد. شعر بالخوف، لكنه أخبر أسرته بما حدث. شكرته أمه على صدقه، وساعداه في إصلاح ما أمكن.","لماذا يجعلنا الصدق أكثر ثقة؟","تحدّث اليوم بصدق عن موقف صغير."],
-  ["👐","الأمانة","نحفظ الحقوق ونؤدي ما اؤتمنّا عليه.","وجدت مريم قلماً جميلاً في الصف. لم تعرف صاحبه، فسلمته إلى المعلمة حتى يعود إلى من فقده.","كيف نتصرف عندما نجد شيئاً لا يخصنا؟","أعد شيئاً إلى صاحبه أو احفظ أمانة."],
-  ["🦁","الشجاعة","الشجاعة أن نفعل الصواب ولو كان صعباً.","رأى عمر زميلاً وحيداً في ساحة اللعب، فاقترب منه ودعاه للمشاركة. احتاج إلى جرأة، لكنه صنع صداقة جديدة.","هل الشجاعة تعني غياب الخوف؟","افعل اليوم خطوة نافعة تحتاج إلى جرأة."],
-  ["🌷","الرحمة","نرفق بالناس والحيوان ونحترم مشاعرهم.","لاحظت ليلى أن نبتة صغيرة ذبلت، فسقتها ووضعتها في مكان مناسب. تعلمت أن الرحمة تشمل كل مخلوق.","كيف نظهر الرحمة في البيت؟","قدّم مساعدة أو كلمة مواساة."],
-  ["📚","حب العلم","نسأل ونتحقق ونتعلم كل يوم.","سأل ياسر: لماذا تطفو بعض الأشياء؟ بحث مع والده، وجرب وضع أشياء آمنة في وعاء ماء، وسجل ما لاحظه.","ما السؤال الذي تريد اكتشاف إجابته؟","تعلّم معلومة جديدة وشاركها."],
-  ["💡","الإبداع","نستخدم الخيال لصنع حلول نافعة.","صممت هدى من علبة فارغة حافظة للأقلام. لم تكن مثالية، لكنها تعلمت أن الأفكار تكبر بالتجربة.","ما الشيء الذي يمكن إعادة استخدامه؟","اصنع شيئاً بسيطاً من مواد آمنة."]
- ],
- challengeDone:"أحسنت! كل خطوة نافعة تصنع فرقاً. شارك أسرتك ما أنجزته."
+ar:{
+brand:"أبطال القيم",brandSub:"جيل العظماء",navJourney:"رحلتنا",navValues:"القيم",navStories:"القصص",navFamily:"للأسرة",start:"ابدأ الرحلة",eyebrow:"رحلة تصنع الفرق… من الداخل إلى العالم",heroTitle:"نزرع القيم اليوم،<br><em>لنصنع عظماء الغد.</em>",heroLead:"مساحة تنمو فيها العقول والقلوب معًا؛ يتعلّم فيها أبناؤنا بالقصص، ويكتشفون قوتهم بالتحديات، ويصنعون أثرًا طيبًا كل يوم.",discover:"اكتشف الرحلة",exploreValues:"تعرّف على القيم",forEveryFamily:"لكل أسرة تؤمن بالمستقبل",smallSteps:"خطوات صغيرة تصنع أثرًا كبيرًا",artLabelTop:"فضول يقود إلى المعرفة",bookTitle:"عالم<br>القيم",artLabelBottom:"كل يوم فرصة للنمو",artLabelSmall:"تعلّم • جرّب • أبدع",heroFoot:"رحلة بناء الإنسان",manifesto:"العظمة ليست لقبًا نمنحه… بل أثرٌ نبنيه بالعلم والخلق والعمل.",journeyEyebrow:"كيف ننمو؟",journeyTitle:"رحلة صغيرة، <em>وأثر كبير.</em>",journeyLead:"نحوّل المعاني الجميلة إلى تجارب يومية بسيطة، تجمع بين المتعة والتعلّم والعمل.",stepOne:"اكتشف",stepOneText:"تعرّف إلى قيمة جديدة من خلال قصة قريبة من عالمك.",stepTwo:"مارس",stepTwoText:"حوّل ما تعلّمته إلى تحدٍّ صغير في البيت أو المدرسة.",stepThree:"انمُ",stepThreeText:"احتفل بتقدّمك، وشارك أثرًا طيبًا مع من حولك.",valuesEyebrow:"أساس الشخصية",valuesTitle:"قيم تُضيء <em>الطريق.</em>",valuesLead:"ست ركائز نغرسها بالممارسة والقدوة، لتصبح جزءًا من شخصية الطفل واختياراته.",honesty:"الصدق",honestyText:"أن تكون كلمتنا مرآة لقلوبنا.",trust:"الأمانة",trustText:"أن نحفظ الحقوق ونفي بالعهود.",courage:"الشجاعة",courageText:"أن نختار الصواب بثبات ورحمة.",mercy:"الرحمة",mercyText:"أن نشعر بالآخرين ونحسن إليهم.",knowledge:"حب العلم",knowledgeText:"أن نسأل ونتعلّم ونبحث عن الحقيقة.",creativity:"الإبداع",creativityText:"أن نحول الأفكار إلى حلول نافعة.",storyCaption:"حكايات توقظ الخيال وتُهذّب القلب",storyEyebrow:"من مكتبة الحكايات",storyTitle:"كل قيمة…<br><em>وراءها حكاية.</em>",storyLead:"القصة بابٌ إلى القلب والعقل. نبدأ بحكايات قصيرة تفتح باب الحوار، وتمنح الطفل فرصة ليرى القيمة في مواقف الحياة.",storyMeta:"قصة قصيرة • سؤال للتفكير • نشاط عائلي",readStory:"اكتشف قصة اليوم",challengeEyebrow:"تحدّي اليوم",challengeTitle:"الأثر يبدأ<br><em>بخطوة منك.</em>",challengeLead:"اختر عملًا صغيرًا، ونفّذه اليوم. فالقيم تكبر حين نعيشها.",challengeTag:"تحدٍّ عائلي بسيط",todayMission:"مهمتك اليوم",missionTitle:"اصنع ابتسامة",missionText:"قدّم مساعدة أو كلمة طيبة لشخص من حولك، دون أن تنتظر مقابلًا.",missionQuestion:"كيف ستصنع أثرًا طيبًا اليوم؟",completeMission:"أنجزت التحدي",missionDone:"أحسنت! لقد بدأت بصناعة أثر طيب اليوم.",familyEyebrow:"شراكة تصنع الأثر",familyTitle:"الأسرة هي <em>البداية.</em>",familyLead:"نؤمن أن بناء جيل عظيم يبدأ من بيتٍ يحتضن الحوار، ويقدّر المحاولة، ويكون فيه الكبار قدوة بالفعل قبل القول.",familyQuote:"ازرع قيمة، وامنحها وقتًا… وسترى أثرها ينمو.",familyQuoteSmall:"رسالتنا لكل أسرة",footerLine:"نزرع القيم اليوم، لنصنع عظماء الغد.",rights:"جميع الحقوق محفوظة"
 },
-en: {
- brand:"Heroes of Values",tagline:"Generation of Greatness",language:"Language",eyebrow:"A journey where values grow",
- heroTitle:"Plant values today,<br>grow tomorrow’s greats.",heroText:"A family journey bringing together faith, character, knowledge and creativity through meaningful stories, activities and challenges.",
- start:"Begin the journey",discover:"Discover & learn",pathTitle:"Every value begins a story",pathText:"Choose a value, read its story, then try a small challenge with your family.",
- today:"Today’s challenge",challengeTitle:"A small act. A lasting impact.",challengeText:"Choose one helpful act today: help at home, speak kindly, or share something new you learned.",
- complete:"I completed it",familyEyebrow:"Learning together",familyTitle:"Family is part of the journey",familyText:"Values become habits when parents and children share conversations, stories and everyday experiences.",
- footer:"From the roots of civilization to the horizons of the future.",rights:"Heroes of Values. All rights reserved.",familyQuestion:"Family question",
- values:[
-  ["🤍","Honesty","Tell the truth and build trust.","Sami was playing near the garden when he accidentally broke a flowerpot. He felt afraid, but told his family what happened. His mother thanked him for being honest, and they worked together to fix what they could.","Why does honesty help people trust us?","Be honest about one small moment today."],
-  ["👐","Trustworthiness","Respect what belongs to others and keep your promises.","Mariam found a lovely pen in class. She did not know its owner, so she gave it to her teacher to help return it.","What should we do when we find something that is not ours?","Return something or take good care of a trust."],
-  ["🦁","Courage","Courage means doing what is right, even when it is difficult.","Omar noticed a classmate sitting alone. He invited him to play. It took courage, and it opened the door to a new friendship.","Does courage mean never feeling afraid?","Take one helpful step that requires courage."],
-  ["🌷","Compassion","Be gentle with people, animals and their feelings.","Layla noticed a small plant had wilted. She watered it and moved it to a better place. She learned that compassion includes every living thing.","How can we show compassion at home?","Offer help or comforting words."],
-  ["📚","Love of learning","Ask questions, check facts and keep learning.","Yasir wondered why some objects float. With his father, he explored the question using safe objects and a bowl of water, recording what he noticed.","What question would you like to explore?","Learn one new fact and share it."],
-  ["💡","Creativity","Use imagination to make helpful solutions.","Huda turned an empty box into a pencil holder. It was not perfect, but she learned that ideas grow through trying.","What could you reuse in a new way?","Make something simple from safe materials."]
- ],
- challengeDone:"Well done! Every helpful step makes a difference. Share what you did with your family."
+en:{
+brand:"Values Heroes",brandSub:"A GENERATION OF GREATNESS",navJourney:"Our journey",navValues:"Values",navStories:"Stories",navFamily:"For families",start:"Begin the journey",eyebrow:"A journey that makes a difference—from within to the world",heroTitle:"Plant values today,<br><em>shape tomorrow’s leaders.</em>",heroLead:"A place where minds and hearts grow together. Children learn through stories, discover their strengths through challenges, and create a positive impact every day.",discover:"Explore the journey",exploreValues:"Discover the values",forEveryFamily:"For every family that believes in tomorrow",smallSteps:"Small steps. Meaningful impact.",artLabelTop:"Curiosity leads to knowledge",bookTitle:"A world<br>of values",artLabelBottom:"Every day is a chance to grow",artLabelSmall:"Learn • Try • Create",heroFoot:"A journey of human growth",manifesto:"Greatness is not a title we give. It is an impact we build through knowledge, character and action.",journeyEyebrow:"How do we grow?",journeyTitle:"A small journey, <em>a lasting impact.</em>",journeyLead:"We turn meaningful ideas into simple daily experiences that bring together joy, learning and action.",stepOne:"Discover",stepOneText:"Meet a new value through a story close to your world.",stepTwo:"Practice",stepTwoText:"Turn what you learned into a small challenge at home or school.",stepThree:"Grow",stepThreeText:"Celebrate your progress and share kindness with others.",valuesEyebrow:"The foundations of character",valuesTitle:"Values that light <em>the way.</em>",valuesLead:"Six foundations nurtured through practice and example, becoming part of a child’s character and choices.",honesty:"Honesty",honestyText:"Let our words reflect our hearts.",trust:"Trustworthiness",trustText:"Respect rights and keep our promises.",courage:"Courage",courageText:"Choose what is right with strength and kindness.",mercy:"Compassion",mercyText:"Understand others and treat them with care.",knowledge:"Love of learning",knowledgeText:"Ask, learn and seek the truth.",creativity:"Creativity",creativityText:"Turn ideas into useful solutions.",storyCaption:"Stories that awaken imagination and nurture the heart",storyEyebrow:"From the story library",storyTitle:"Every value has<br><em>a story behind it.</em>",storyLead:"A story opens the door to heart and mind. We begin with short tales that spark conversation and help children recognize values in everyday life.",storyMeta:"Short story • Thoughtful question • Family activity",readStory:"Discover today’s story",challengeEyebrow:"Today’s challenge",challengeTitle:"Positive change<br><em>starts with you.</em>",challengeLead:"Choose one small good deed and do it today. Values grow when we live them.",challengeTag:"A simple family challenge",todayMission:"Your mission today",missionTitle:"Create a smile",missionText:"Offer help or a kind word to someone around you, without expecting anything in return.",missionQuestion:"How will you make a positive impact today?",completeMission:"Challenge completed",missionDone:"Well done! You have started making a positive difference today.",familyEyebrow:"A partnership that makes an impact",familyTitle:"Family is <em>where it begins.</em>",familyLead:"We believe raising a remarkable generation starts at home—with open conversations, encouragement to try, and adults who lead by example.",familyQuote:"Plant a value and give it time… then watch its impact grow.",familyQuoteSmall:"A message to every family",footerLine:"Plant values today. Shape tomorrow’s leaders.",rights:"All rights reserved"
 },
-fr: {
- brand:"Héros des Valeurs",tagline:"Génération de grandeur",language:"Langue",eyebrow:"Un voyage où les valeurs grandissent",
- heroTitle:"Cultivons les valeurs aujourd’hui,<br>préparons les grands de demain.",heroText:"Un parcours familial qui unit foi, caractère, connaissance et créativité à travers des histoires, activités et défis utiles.",
- start:"Commencer le parcours",discover:"Découvrir et apprendre",pathTitle:"Chaque valeur commence par une histoire",pathText:"Choisissez une valeur, lisez son histoire, puis essayez un petit défi en famille.",
- today:"Défi du jour",challengeTitle:"Un petit geste, un grand effet.",challengeText:"Choisissez une action utile aujourd’hui : aider à la maison, dire un mot gentil ou partager une découverte.",
- complete:"Défi accompli",familyEyebrow:"Apprendre ensemble",familyTitle:"La famille accompagne le parcours",familyText:"Les valeurs deviennent des habitudes lorsque parents et enfants partagent dialogues, histoires et expériences quotidiennes.",
- footer:"Des racines de la civilisation aux horizons de l’avenir.",rights:"Héros des Valeurs. Tous droits réservés.",familyQuestion:"Question pour la famille",
- values:[
-  ["🤍","Honnêteté","Dire la vérité et construire la confiance.","Sami jouait près du jardin lorsqu’il a cassé un pot de fleurs par accident. Il avait peur, mais il a raconté la vérité à sa famille. Sa mère l’a remercié et ils ont réparé ce qu’ils pouvaient.","Pourquoi l’honnêteté inspire-t-elle confiance ?","Racontez honnêtement un petit événement aujourd’hui."],
-  ["👐","Loyauté","Respecter les affaires d’autrui et tenir ses engagements.","Mariam a trouvé un joli stylo en classe. Ne connaissant pas son propriétaire, elle l’a remis à l’enseignante pour qu’il retrouve son propriétaire.","Que faire lorsqu’on trouve un objet qui ne nous appartient pas ?","Rendez un objet ou prenez soin d’une responsabilité."],
-  ["🦁","Courage","Faire ce qui est juste, même lorsque c’est difficile.","Omar a remarqué un camarade seul dans la cour. Il l’a invité à jouer. Il a fallu du courage, et une nouvelle amitié est née.","Le courage signifie-t-il ne jamais avoir peur ?","Faites aujourd’hui un geste utile qui demande du courage."],
-  ["🌷","Compassion","Être bienveillant envers les personnes, les animaux et leurs sentiments.","Layla a remarqué qu’une petite plante fanait. Elle l’a arrosée et déplacée. Elle a appris que la compassion concerne tous les êtres vivants.","Comment montrer de la compassion à la maison ?","Offrez de l’aide ou des paroles réconfortantes."],
-  ["📚","Goût d’apprendre","Poser des questions, vérifier et apprendre chaque jour.","Yasir s’est demandé pourquoi certains objets flottent. Avec son père, il a fait une expérience simple et sûre avec de l’eau et a noté ses observations.","Quelle question aimeriez-vous explorer ?","Apprenez un fait nouveau et partagez-le."],
-  ["💡","Créativité","Imaginer des solutions utiles.","Huda a transformé une boîte vide en pot à crayons. Ce n’était pas parfait, mais elle a appris que les idées grandissent avec l’expérience.","Que pourriez-vous réutiliser autrement ?","Fabriquez quelque chose de simple avec du matériel sûr."]
- ],
- challengeDone:"Bravo ! Chaque geste utile fait une différence. Racontez à votre famille ce que vous avez accompli."
-}
-};
-
-const languageSelect = document.getElementById("language");
-const grid = document.getElementById("valueGrid");
-const dialog = document.getElementById("storyDialog");
-let currentLang = "ar";
-
-function render(lang) {
-  currentLang = lang;
-  const t = translations[lang];
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-  document.body.dir = lang === "ar" ? "rtl" : "ltr";
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const key = el.dataset.i18n;
-    if (t[key] !== undefined) el.innerHTML = t[key];
-  });
-  grid.innerHTML = "";
-  t.values.forEach((v, i) => {
-    const card = document.createElement("article");
-    card.className = "value-card";
-    card.innerHTML = `<div class="value-icon">${v[0]}</div><h3></h3><p></p><button class="text-btn" type="button"></button>`;
-    card.querySelector("h3").textContent = v[1];
-    card.querySelector("p").textContent = v[2];
-    card.querySelector("button").textContent = lang === "ar" ? "اقرأ القصة ←" : lang === "fr" ? "Lire l’histoire ←" : "Read the story →";
-    card.querySelector("button").addEventListener("click", () => openStory(i));
-    grid.appendChild(card);
-  });
-}
-function openStory(i) {
-  const v = translations[currentLang].values[i];
-  document.getElementById("storyLabel").textContent = currentLang === "ar" ? "قصة قيمة" : currentLang === "fr" ? "Histoire d’une valeur" : "A values story";
-  document.getElementById("storyTitle").textContent = v[1];
-  document.getElementById("storyBody").textContent = v[3];
-  document.getElementById("storyQuestion").textContent = v[4] + " " + v[5];
-  dialog.showModal();
-}
-languageSelect.addEventListener("change", e => render(e.target.value));
-document.getElementById("closeDialog").addEventListener("click", () => dialog.close());
-dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
-document.getElementById("completeChallenge").addEventListener("click", () => {
-  document.getElementById("feedback").textContent = translations[currentLang].challengeDone;
-});
-document.getElementById("year").textContent = new Date().getFullYear();
-render("ar");
+fr:{
+brand:"Héros des valeurs",brandSub:"UNE GÉNÉRATION D’EXCELLENCE",navJourney:"Notre parcours",navValues:"Valeurs",navStories:"Histoires",navFamily:"Familles",start:"Commencer",eyebrow:"Un parcours qui change le monde, de l’intérieur vers l’extérieur",heroTitle:"Cultivons les valeurs,<br><em>bâtissons demain.</em>",heroLead:"Un espace où les esprits et les cœurs grandissent ensemble. Les enfants apprennent par les histoires, découvrent leurs forces grâce aux défis et agissent positivement chaque jour.",discover:"Découvrir le parcours",exploreValues:"Explorer les valeurs",forEveryFamily:"Pour chaque famille qui croit en l’avenir",smallSteps:"De petits pas, un grand impact.",artLabelTop:"La curiosité mène au savoir",bookTitle:"Le monde<br>des valeurs",artLabelBottom:"Chaque jour, une chance de grandir",artLabelSmall:"Apprendre • Essayer • Créer",heroFoot:"Un parcours pour grandir",manifesto:"La grandeur n’est pas un titre : c’est un impact construit par le savoir, le caractère et l’action.",journeyEyebrow:"Comment grandir ?",journeyTitle:"Un petit parcours, <em>un grand impact.</em>",journeyLead:"Nous transformons les belles idées en expériences quotidiennes qui unissent plaisir, apprentissage et action.",stepOne:"Découvrir",stepOneText:"Découvre une nouvelle valeur à travers une histoire proche de ton quotidien.",stepTwo:"Pratiquer",stepTwoText:"Transforme ton apprentissage en petit défi à la maison ou à l’école.",stepThree:"Grandir",stepThreeText:"Célèbre tes progrès et partage tes bonnes actions.",valuesEyebrow:"Les fondations du caractère",valuesTitle:"Des valeurs qui éclairent <em>le chemin.</em>",valuesLead:"Six piliers cultivés par la pratique et l’exemple, pour guider le caractère et les choix de l’enfant.",honesty:"Honnêteté",honestyText:"Que nos paroles reflètent notre cœur.",trust:"Intégrité",trustText:"Respecter les droits et tenir ses promesses.",courage:"Courage",courageText:"Choisir le bien avec force et bienveillance.",mercy:"Compassion",mercyText:"Comprendre les autres et prendre soin d’eux.",knowledge:"Goût du savoir",knowledgeText:"Questionner, apprendre et chercher la vérité.",creativity:"Créativité",creativityText:"Transformer les idées en solutions utiles.",storyCaption:"Des histoires qui éveillent l’imagination et le cœur",storyEyebrow:"Dans notre bibliothèque",storyTitle:"Chaque valeur a<br><em>son histoire.</em>",storyLead:"Une histoire ouvre les portes du cœur et de l’esprit. Nos récits courts invitent au dialogue et aident les enfants à reconnaître les valeurs dans la vie quotidienne.",storyMeta:"Histoire courte • Question • Activité en famille",readStory:"Découvrir l’histoire du jour",challengeEyebrow:"Le défi du jour",challengeTitle:"Le changement<br><em>commence par toi.</em>",challengeLead:"Choisis une petite bonne action et réalise-la aujourd’hui. Les valeurs grandissent quand on les vit.",challengeTag:"Un défi simple en famille",todayMission:"Ta mission du jour",missionTitle:"Offrir un sourire",missionText:"Aide quelqu’un ou adresse-lui un mot gentil, sans rien attendre en retour.",missionQuestion:"Comment feras-tu du bien aujourd’hui ?",completeMission:"Défi accompli",missionDone:"Bravo ! Tu as commencé à faire une différence aujourd’hui.",familyEyebrow:"Un partenariat qui compte",familyTitle:"La famille est <em>le point de départ.</em>",familyLead:"Nous croyons qu’une génération remarquable grandit dans un foyer qui encourage le dialogue, valorise les efforts et montre l’exemple.",familyQuote:"Plante une valeur, laisse-lui du temps… et regarde-la grandir.",familyQuoteSmall:"Un message à chaque famille",footerLine:"Cultivons les valeurs, bâtissons demain.",rights:"Tous droits réservés"
+}};
+const langSelect=document.getElementById('language');
+function setLanguage(lang){const dict=translations[lang]||translations.ar;document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(dict[key]!==undefined)el.innerHTML=dict[key]});document.title=dict.brand+' – '+dict.brandSub;localStorage.setItem('abtal-language',lang)}
+langSelect.addEventListener('change',e=>setLanguage(e.target.value));
+const saved=localStorage.getItem('abtal-language')||'ar';langSelect.value=saved;setLanguage(saved);
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('completeMission').addEventListener('click',()=>{const lang=langSelect.value;document.getElementById('missionFeedback').textContent=translations[lang].missionDone;document.getElementById('completeMission').classList.add('completed');document.getElementById('completeMission').setAttribute('aria-pressed','true');localStorage.setItem('abtal-mission-'+new Date().toDateString(),'done')});
+document.getElementById('menuToggle').addEventListener('click',()=>document.querySelector('.nav-links').classList.toggle('open'));
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.nav-links').classList.remove('open')));
