@@ -36,3 +36,10 @@
 - Hero dashboard calculates levels at 50 XP per level and shows badge status.
 - Progress remains stored in the same browser/device using localStorage.
 - Replace the existing `index.html`, `styles.css`, `app.js`, and `README.md` in the GitHub Pages repository root.
+
+
+## الإصدار 0.6 — تحدي الصدق
+- أضيف تحدٍ تفاعلي ثانٍ: إعادة محفظة مفقودة إلى صاحبها عبر تسليمها إلى المعلم أو المسؤول.
+- الإجابة الصحيحة تمنح 15 نقطة خبرة مرة واحدة لكل بطل، وتفتح شارة «حارس الصدق».
+- تُحفظ النتيجة على الجهاز نفسه باستخدام التخزين المحلي.
+- للحفاظ على تقدم المستخدمين الحاليين، لا تحذفوا بيانات المتصفح أو التخزين المحلي عند تحديث الملفات.

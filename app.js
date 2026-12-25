@@ -65,6 +65,10 @@ document.getElementById('heroForm').addEventListener('submit',event=>{
    document.getElementById('dashboardXP').textContent=xp;
    const badgeUnlocked=(hero.badges||[]).includes('smile-maker')||!!hero.firstChallengeDone;
    const badge=document.getElementById('smileBadge');if(badge){badge.classList.toggle('badge-unlocked',badgeUnlocked);badge.classList.toggle('badge-locked',!badgeUnlocked);document.getElementById('smileBadgeStatus').textContent=badgeUnlocked?'مكتسبة':'مقفلة';badge.querySelector('small').textContent=badgeUnlocked?'أنجزت أول تحدٍ ونشرت ابتسامة.':'تُفتح بعد إنجاز تحدي «اصنع ابتسامة»';}
+   const honestyUnlocked=(hero.badges||[]).includes('honesty-guardian')||!!hero.honestyChallengeDone;
+   const honestyBadge=document.getElementById('honestyBadge');if(honestyBadge){honestyBadge.classList.toggle('badge-unlocked',honestyUnlocked);honestyBadge.classList.toggle('badge-locked',!honestyUnlocked);document.getElementById('honestyBadgeStatus').textContent=honestyUnlocked?'مكتسبة':'مقفلة';honestyBadge.querySelector('small').textContent=honestyUnlocked?'اخترت التصرف الصادق وأعدت الأمانة إلى أهلها.':'تُفتح بعد اختيار التصرف الصادق في التحدي الثاني';}
+   const honestyButton=document.getElementById('completeHonesty');if(honestyButton){honestyButton.disabled=!!hero.honestyChallengeDone;honestyButton.textContent=hero.honestyChallengeDone?'أُنجز التحدي ✓':'تحقق من إجابتي';}
+   if(hero.honestyChallengeDone){document.getElementById('honestyFeedback').textContent='أحسنت! الصدق يحفظ الحقوق ويبني الثقة. حصلت على 15 نقطة وشارة حارس الصدق.';}
    document.getElementById('levelNote').textContent='تبقّى '+(50-(xp%50))+' نقطة للمستوى التالي.';
    document.getElementById('dashboardTasks').textContent=hero.completedChallenges||0;
    const done=!!hero.firstChallengeDone;
@@ -74,6 +78,18 @@ document.getElementById('heroForm').addEventListener('submit',event=>{
    document.getElementById('challengeFeedback').textContent=done?'أحسنت! لقد حصلت على نقاطك.':'';
    dashboard.scrollIntoView({behavior:'smooth',block:'start'});
  }
+ document.getElementById('completeHonesty').addEventListener('click',()=>{
+   const answer=document.getElementById('honestyAnswer').value;
+   const feedback=document.getElementById('honestyFeedback');
+   if(!answer){feedback.textContent='اختر إجابة أولاً، ثم اضغط تحقق من إجابتي.';return;}
+   if(answer!=='return'){feedback.textContent='فكّر مرة أخرى: كيف نحافظ على حق صاحب المحفظة؟ يمكنك المحاولة مجدداً.';return;}
+   try{
+     const hero=JSON.parse(localStorage.getItem('abtal-hero-profile')||'null');
+     if(!hero){feedback.textContent='أنشئ بطلك أولاً حتى نحفظ إنجازك.';return;}
+     if(!hero.honestyChallengeDone){hero.honestyChallengeDone=true;hero.xp=(hero.xp||0)+15;hero.completedChallenges=(hero.completedChallenges||0)+1;hero.badges=Array.from(new Set([...(hero.badges||[]),'honesty-guardian']));localStorage.setItem('abtal-hero-profile',JSON.stringify(hero));}
+     showHeroDashboard(hero);
+   }catch(error){feedback.textContent='تعذر حفظ التقدم على هذا الجهاز. حاول مرة أخرى.';}
+ });
  document.getElementById('completeChallenge').addEventListener('click',()=>{
    try{
      const hero=JSON.parse(localStorage.getItem('abtal-hero-profile')||'null');

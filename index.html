@@ -94,7 +94,22 @@
       <section class="hero-dashboard" id="heroDashboard" hidden aria-live="polite">
         <div class="dashboard-heading"><div><div class="eyebrow"><span class="eyebrow-dot"></span>رحلتي</div><h2>مرحباً بك يا <em id="dashboardName">بطل</em></h2><p>هذه بداية رحلتك نحو العلم والخلق والعمل.</p></div><div class="dashboard-avatar" id="dashboardAvatar">🧑‍🚀</div></div>
         <div class="dashboard-stats"><div><strong id="dashboardLevel">1</strong><span>المستوى</span></div><div><strong id="dashboardXP">0</strong><span>نقاط الخبرة</span></div><div><strong id="dashboardTasks">0</strong><span>تحديات مكتملة</span></div></div>
-        <article class="first-challenge"><span class="challenge-kicker">التحدي الأول • صناعة الأثر</span><h3>اصنع ابتسامة</h3><p>قدّم مساعدة أو كلمة طيبة لشخص من حولك، دون أن تنتظر مقابلًا. فربما تكون ابتسامتك أجمل هدية في يومه.</p><button class="button button-gold" id="completeChallenge" type="button">أنجزت التحدي +10 نقاط</button><p class="challenge-feedback" id="challengeFeedback" aria-live="polite"></p></article><section class="badge-shelf" aria-label="الشارات والإنجازات"><div class="badge-shelf-heading"><span class="challenge-kicker">إنجازاتك</span><h3>شارات الأثر الطيب</h3><p>كل عمل نافع يترك علامة جميلة في رحلتك.</p></div><div class="badge-list" id="badgeList"><div class="badge-item badge-locked" id="smileBadge"><span class="badge-medal">☀️</span><div><strong>صانع الابتسامة</strong><small>تُفتح بعد إنجاز تحدي «اصنع ابتسامة»</small></div><span class="badge-status" id="smileBadgeStatus">مقفلة</span></div></div><p class="level-note" id="levelNote">كل 50 نقطة خبرة تفتح لك مستوى جديدًا.</p></section>
+        <article class="first-challenge"><span class="challenge-kicker">التحدي الأول • صناعة الأثر</span><h3>اصنع ابتسامة</h3><p>قدّم مساعدة أو كلمة طيبة لشخص من حولك، دون أن تنتظر مقابلًا. فربما تكون ابتسامتك أجمل هدية في يومه.</p><button class="button button-gold" id="completeChallenge" type="button">أنجزت التحدي +10 نقاط</button><p class="challenge-feedback" id="challengeFeedback" aria-live="polite"></p></article>
+        <article class="first-challenge honesty-challenge" id="honestyChallenge">
+          <span class="challenge-kicker">التحدي الثاني • قيمة الصدق</span>
+          <h3>اختر الصدق</h3>
+          <p>وجدتَ محفظة صغيرة في ساحة المدرسة، ولا تعرف صاحبها. ماذا تفعل؟</p>
+          <label for="honestyAnswer">اختر التصرف الصحيح:</label>
+          <select id="honestyAnswer" class="honesty-select">
+            <option value="">اختر إجابتك</option>
+            <option value="keep">أحتفظ بها لأنها وجدتها</option>
+            <option value="hide">أخفيها ولا أخبر أحداً</option>
+            <option value="return">أسلّمها إلى المعلم أو المسؤول ليساعد في إعادتها لصاحبها</option>
+          </select>
+          <button class="button button-gold" id="completeHonesty" type="button">تحقق من إجابتي</button>
+          <p class="challenge-feedback" id="honestyFeedback" aria-live="polite"></p>
+        </article>
+        <section class="badge-shelf" aria-label="الشارات والإنجازات"><div class="badge-shelf-heading"><span class="challenge-kicker">إنجازاتك</span><h3>شارات الأثر الطيب</h3><p>كل عمل نافع يترك علامة جميلة في رحلتك.</p></div><div class="badge-list" id="badgeList"><div class="badge-item badge-locked" id="smileBadge"><span class="badge-medal">☀️</span><div><strong>صانع الابتسامة</strong><small>تُفتح بعد إنجاز تحدي «اصنع ابتسامة»</small></div><span class="badge-status" id="smileBadgeStatus">مقفلة</span></div><div class="badge-item badge-locked" id="honestyBadge"><span class="badge-medal">🛡️</span><div><strong>حارس الصدق</strong><small>تُفتح بعد اختيار التصرف الصادق في التحدي الثاني</small></div><span class="badge-status" id="honestyBadgeStatus">مقفلة</span></div></div><p class="level-note" id="levelNote">كل 50 نقطة خبرة تفتح لك مستوى جديدًا.</p></section>
       </section>
     </section>
 
