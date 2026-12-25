@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#075b46">
+  <meta name="description" content="أبطال القيم – نزرع القيم اليوم، لنصنع عظماء الغد.">
+  <title>أبطال القيم – جيل العظماء</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="أبطال القيم">
+      <span class="brand-mark">✦</span>
+      <span><strong data-i18n="brand">أبطال القيم</strong><small data-i18n="tagline">جيل العظماء</small></span>
+    </a>
+    <div class="header-actions">
+      <label class="sr-only" for="language" data-i18n="language">اللغة</label>
+      <select id="language" aria-label="Language">
+        <option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option>
+      </select>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow" data-i18n="eyebrow">رحلة تنمو فيها القيم</span>
+        <h1 data-i18n="heroTitle">نزرع القيم اليوم،<br>لنصنع عظماء الغد.</h1>
+        <p data-i18n="heroText">رحلة عائلية تجمع الإيمان والأخلاق والمعرفة والإبداع، من خلال قصص وأنشطة وتحديات هادفة.</p>
+        <a class="primary-btn" href="#journey" data-i18n="start">ابدأ الرحلة</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="arch arch-one"></div><div class="arch arch-two"></div>
+        <div class="book">✧</div><div class="star s1">✦</div><div class="star s2">✧</div>
+      </div>
+    </section>
+
+    <section class="section intro" id="journey">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="discover">اكتشف وتعلّم</span>
+        <h2 data-i18n="pathTitle">كل قيمة بداية حكاية</h2>
+        <p data-i18n="pathText">اختر قيمة، اقرأ قصتها، ثم جرّب تحدياً صغيراً مع أسرتك.</p>
+      </div>
+      <div class="value-grid" id="valueGrid"></div>
+    </section>
+
+    <section class="challenge">
+      <div>
+        <span class="eyebrow" data-i18n="today">تحدّي اليوم</span>
+        <h2 data-i18n="challengeTitle">عمل صغير… أثر كبير</h2>
+        <p data-i18n="challengeText">اختر عملاً نافعاً اليوم: ساعد في المنزل، أو قل كلمة طيبة، أو شارك معلومة جديدة.</p>
+      </div>
+      <button class="gold-btn" id="completeChallenge" data-i18n="complete">أنجزت التحدي</button>
+      <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="section family">
+      <div class="family-icon">♡</div>
+      <div><span class="eyebrow" data-i18n="familyEyebrow">نتعلّم معاً</span>
+        <h2 data-i18n="familyTitle">الأسرة شريك الرحلة</h2>
+        <p data-i18n="familyText">تتحول القيم إلى سلوك حين يشارك الوالدان والأبناء في الحوار والقصص والتجارب اليومية.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand footer-brand"><span class="brand-mark">✦</span><span><strong data-i18n="brand">أبطال القيم</strong><small data-i18n="tagline">جيل العظماء</small></span></div>
+    <p data-i18n="footer">من جذور الحضارة إلى آفاق المستقبل.</p>
+    <small>© <span id="year"></span> <span data-i18n="rights">أبطال القيم. جميع الحقوق محفوظة.</span></small>
+  </footer>
+
+  <dialog id="storyDialog">
+    <button class="close-dialog" id="closeDialog" aria-label="Close">×</button>
+    <span class="eyebrow" id="storyLabel"></span>
+    <h2 id="storyTitle"></h2>
+    <p id="storyBody"></p>
+    <div class="mini-task"><strong data-i18n="familyQuestion">سؤال للأسرة</strong><p id="storyQuestion"></p></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
